@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "Stainless Steel Water Bottle",
+    "brand": "HydroFlask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Blue",
+    "price": 29.99,
+    "inStock": true,
+    "weight": "350g",
+    "lifespan": "10 years",
+    "hotColdSupport": true
+  },
+  {
+    "id": 2,
+    "name": "Glass Sports Bottle",
+    "brand": "Contigo",
+    "capacity": "500ml",
+    "material": "Glass",
+    "color": "Clear",
+    "price": 19.99,
+    "inStock": true,
+    "weight": "280g",
+    "lifespan": "5 years",
+    "hotColdSupport": false
+  },
+  {
+    "id": 3,
+    "name": "Plastic Water Bottle",
+    "brand": "Nalgene",
+    "capacity": "1000ml",
+    "material": "BPA-Free Plastic",
+    "color": "Green",
+    "price": 12.99,
+    "inStock": false,
+    "weight": "180g",
+    "lifespan": "3 years",
+    "hotColdSupport": false
+  },
+  {
+    "id": 4,
+    "name": "Insulated Thermal Bottle",
+    "brand": "Yeti",
+    "capacity": "600ml",
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price": 34.99,
+    "inStock": true,
+    "weight": "420g",
+    "lifespan": "15 years",
+    "hotColdSupport": true
+  },
+  {
+    "id": 5,
+    "name": "Collapsible Bottle",
+    "brand": "Nomader",
+    "capacity": "650ml",
+    "material": "Silicone",
+    "color": "Red",
+    "price": 24.99,
+    "inStock": true,
+    "weight": "150g",
+    "lifespan": "4 years",
+    "hotColdSupport": false
+  }
+]
